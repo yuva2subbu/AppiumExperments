@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+encoding//src/test/java/AppiumGesturesActions/CalculatorMobileActions.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/DragAndDrop.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/LongPressCalculator.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/MobileGesturesApi.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/ScrollActionWithoutCoordinates.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/ScrollVertical.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/SingleTapAction.java=UTF-8
+encoding//src/test/java/AppiumGesturesActions/SwipeAction.java=UTF-8
