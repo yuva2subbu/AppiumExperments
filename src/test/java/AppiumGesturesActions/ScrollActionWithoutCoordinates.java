@@ -41,9 +41,9 @@ public class ScrollActionWithoutCoordinates {
 	        androidSwipe("Mithran snacks", driver);
 	        Thread.sleep(2000); 
 	        driver.quit();
-	    }
-  
-	
+	    
+	  }
+	  
 	/**
 	 *
 	 * @Description This method is used to scroll screen in the android
